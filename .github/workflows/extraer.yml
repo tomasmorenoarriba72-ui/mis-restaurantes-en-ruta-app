@@ -1,5 +1,8 @@
 name: Extraer proyecto
 
+permissions:
+  contents: write
+  
 on:
   workflow_dispatch:
 
